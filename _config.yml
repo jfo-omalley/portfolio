@@ -44,7 +44,7 @@ twitter_username: jekyllrb
 github_username:  jfo-omalley
 
 # Build settings
-theme: jekyll-theme-minimal
+theme: minima
 plugins:
   - jekyll-feed
 
